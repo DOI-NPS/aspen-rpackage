@@ -1,4 +1,6 @@
-# 03-10-2026
+# 2026
 
-Added this required NEWS.md file to a template repo for IMD.
+## 11-18-2026
+
+Migrated repo to the DGEC from previous location on nationalparkservice and updated relevant files.
 
